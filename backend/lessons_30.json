@@ -1,0 +1,14 @@
+[
+  {
+    "day": 1,
+    "title": "Dag 1: Wiskunde - Breuken en procenten",
+    "subject": "Wiskunde",
+    "topic": "Breuken en procenten",
+    "content": "Korte theorie over breuken en procenten. Voorbeelden en oefeningen.",
+    "exercises": [
+      {"q": "Wat is 1/2 + 1/4?", "a": "1/2 + 1/4 = 3/4"},
+      {"q": "Bereken 20% van 50.", "a": "20% van 50 is 10."},
+      {"q": "Vereenvoudig 6/8.", "a": "6/8 = 3/4."}
+    ]
+  }
+]
