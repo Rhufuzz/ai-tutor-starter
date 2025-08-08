@@ -1,0 +1,210 @@
+[
+  {
+    "question": "Bereken 3/4 + 5/8.",
+    "solution": "3/4 + 5/8 = 6/8 + 5/8 = 11/8 = 1 3/8"
+  },
+  {
+    "question": "Vereenvoudig 18/24.",
+    "solution": "18/24 = deel door 6 → 3/4"
+  },
+  {
+    "question": "Los op: 2x + 5 = 13.",
+    "solution": "x = 4"
+  },
+  {
+    "question": "Los op: 3x - 7 = 2x + 5.",
+    "solution": "x = 12"
+  },
+  {
+    "question": "Los op: x^2 - 5x + 6 = 0.",
+    "solution": "x = 2 of x = 3"
+  },
+  {
+    "question": "Bereken de oppervlakte van een rechthoek met lengte 8 en breedte 5.",
+    "solution": "Oppervlakte = 8 × 5 = 40"
+  },
+  {
+    "question": "Bereken de inhoud van een kubus met ribbe 3.",
+    "solution": "Inhoud = 3^3 = 27"
+  },
+  {
+    "question": "Een auto rijdt 150 km in 2 uur. Wat is de gemiddelde snelheid in km/h?",
+    "solution": "75 km/h"
+  },
+  {
+    "question": "Zet 36 km/h om naar m/s.",
+    "solution": "36 / 3.6 = 10 m/s"
+  },
+  {
+    "question": "Bereken de afstand als v=20 m/s en t=15 s.",
+    "solution": "s = v × t = 300 m"
+  },
+  {
+    "question": "Los op: (x + 3)(x - 2) = 0.",
+    "solution": "x = -3 of x = 2"
+  },
+  {
+    "question": "Bereken de hypotenusa bij rechthoekige driehoek met zijden 6 en 8.",
+    "solution": "c = √(6² + 8²) = √(36 + 64) = √100 = 10"
+  },
+  {
+    "question": "Los op: 4x = 2(x + 6).",
+    "solution": "x = 6"
+  },
+  {
+    "question": "Wat is 25% van 240?",
+    "solution": "0,25 × 240 = 60"
+  },
+  {
+    "question": "Bereken de gemiddelde snelheid: 60 km in 1,5 uur.",
+    "solution": "v = 60 / 1,5 = 40 km/h"
+  },
+  {
+    "question": "Los op: x/3 + 2 = 5.",
+    "solution": "x = 9"
+  },
+  {
+    "question": "Bereken de waarde van 5^3.",
+    "solution": "125"
+  },
+  {
+    "question": "Wat is de straal als de diameter 10 cm is?",
+    "solution": "straal = 5 cm"
+  },
+  {
+    "question": "Rond 7,349 af naar 2 decimalen.",
+    "solution": "7,35"
+  },
+  {
+    "question": "Los op: 2(x - 1) = 3x + 4.",
+    "solution": "x = -6"
+  },
+  {
+    "question": "Bereken procentuele toename van 50 naar 65.",
+    "solution": "((65 - 50) / 50) × 100% = 30%"
+  },
+  {
+    "question": "Bereken de dichtheid van een object met massa 200 g en volume 50 cm³.",
+    "solution": "ρ = m / V = 200 / 50 = 4 g/cm³"
+  },
+  {
+    "question": "Een kracht van 10 N werkt op een oppervlakte van 2 m². Bereken de druk.",
+    "solution": "p = F / A = 10 / 2 = 5 Pa"
+  },
+  {
+    "question": "Stoichiometrie: hoeveel mol H2 is nodig om 1 mol O2 volledig te laten reageren? (2H2 + O2 → 2H2O)",
+    "solution": "2 mol H2 per 1 mol O2"
+  },
+  {
+    "question": "Los op: x² = 49.",
+    "solution": "x = ±7"
+  },
+  {
+    "question": "Bereken de omtrek van een driehoek met zijden 5, 7 en 9.",
+    "solution": "Omtrek = 5 + 7 + 9 = 21"
+  },
+  {
+    "question": "Los op: 0,2x = 1,4.",
+    "solution": "x = 7"
+  },
+  {
+    "question": "Herschrijf als decimaal: 7/20.",
+    "solution": "0,35"
+  },
+  {
+    "question": "Omrekenen: 5000 m in km.",
+    "solution": "5 km"
+  },
+  {
+    "question": "Los op: 5x + 3 = 2x + 12.",
+    "solution": "x = 3"
+  },
+  {
+    "question": "Bereken de helling van rechte lijn door punten (1, 2) en (4, 11).",
+    "solution": "m = (11 - 2) / (4 - 1) = 9 / 3 = 3"
+  },
+  {
+    "question": "Bereken de oppervlakte van een cirkel met straal 3 (π = 3,1416).",
+    "solution": "A = π × r² = 3,1416 × 9 = 28,2744"
+  },
+  {
+    "question": "Los op: (2x + 1)/3 = 5.",
+    "solution": "x = 7"
+  },
+  {
+    "question": "Wat is het energieverbruik in kWh van een apparaat van 2000 W dat 3 uur aanstaat?",
+    "solution": "E = P × t = 2 kW × 3 h = 6 kWh"
+  },
+  {
+    "question": "Als het aantal inwoners stijgt van 1,2M naar 1,32M, wat is de procentuele stijging?",
+    "solution": "((1,32 - 1,2) / 1,2) × 100% = 10%"
+  },
+  {
+    "question": "Los op: 7x - 5 = 2(3x + 1).",
+    "solution": "x = 7"
+  },
+  {
+    "question": "Bereken x in: x² + x - 6 = 0.",
+    "solution": "x = 2 of x = -3"
+  },
+  {
+    "question": "Omrekenen: 2500 g naar kg.",
+    "solution": "2,5 kg"
+  },
+  {
+    "question": "Bereken het gemiddelde van 4, 8, 12 en 16.",
+    "solution": "Gemiddelde = (4 + 8 + 12 + 16) / 4 = 10"
+  },
+  {
+    "question": "Los op: 9 - 3x = 0.",
+    "solution": "x = 3"
+  },
+  {
+    "question": "Chemie: wat is de molaire massa van H2O (H=1,008, O=16,00)?",
+    "solution": "M = 2 × 1,008 + 16,00 = 18,016 g/mol"
+  },
+  {
+    "question": "Los op: 2x² - 18 = 0.",
+    "solution": "x = ±3"
+  },
+  {
+    "question": "Wiskunde: vind de nulpunten van f(x) = x² - 4x + 3.",
+    "solution": "x = 1 en x = 3"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 1",
+    "solution": "13"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 2",
+    "solution": "14"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 3",
+    "solution": "15"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 4",
+    "solution": "16"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 5",
+    "solution": "17"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 6",
+    "solution": "18"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 7",
+    "solution": "19"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 8",
+    "solution": "20"
+  },
+  {
+    "question": "Eenvoudige optelvraag: 12 + 9",
+    "solution": "21"
+  }
+]
